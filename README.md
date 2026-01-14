@@ -61,6 +61,42 @@ Finally, verify the new endpoint is working by trying it out by going to the `/d
 
 
 
+## 🚀 Getting Started
+
+### Run in GitHub Codespaces or Dev Container
+
+1. **Open in Codespaces or VS Code Dev Container**  
+   Click the "Open in GitHub Codespaces" badge above, or open the folder in VS Code and select "Reopen in Container".
+
+2. **Install dependencies**  
+   The dev container will automatically install dependencies from `requirements.txt`.
+
+3. **Start the API server**  
+   The server will start automatically in the dev container on port 8000.  
+   If running manually, use:
+   ```sh
+   uvicorn main:app --reload --host 0.0.0.0 --port 8000
+   ```
+
+4. **Access the API documentation**  
+   Open [http://localhost:8000](http://localhost:8000) in your browser.  
+   You will be redirected to the interactive API docs at `/docs`.
+
+### Run Tests
+
+To run the tests, use:
+```sh
+pytest
+```
+
+### Project Structure
+
+- `main.py`: FastAPI application
+- `weather.json`: Weather data source
+- `test_main.py`: Unit tests
+- `.well-known/openapi.json`: OpenAPI schema
+
+
 # Legal Notices
 
 Microsoft and any contributors grant you a license to the Microsoft documentation and other content
